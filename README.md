@@ -5,12 +5,11 @@ Personal portfolio for Aviv Assayag, built with Astro. The site is a static page
 ## Features
 
 - Profile hero with CV download and contact links.
-- Work cards and a GitHub contribution graph for `Assaviv`. The graph shows the latest 30 days in a 3-row by 10-column grid and follows the active site theme.
+- Work cards for ControllerDeck, BypassLogic, and SaveApp, and a GitHub contribution graph for `Assaviv`. The graph shows the latest 60 days in a 3-row by 20-column grid (4 by 15 on small screens) and follows the active site theme.
+- Travel section with an interactive map of past trips.
 - Writing, About, and a Contact form that delivers messages to `aviv@assayag.dev` through Resend on Cloudflare Pages.
 - In-page search, opened with the Search button or `Ctrl K` / `⌘ K`.
 - Theme switcher: Night, Daylight, Ember, and Ocean.
-
-The Travel component is present in the source but is currently not rendered on the homepage.
 
 ## Run locally
 
@@ -42,14 +41,15 @@ The Contact form posts to `/api/contact`, which the Cloudflare Worker routes to 
 
 ## Edit the portfolio
 
-- Profile text, navigation, project cards, writing entries, travel labels, and social links: `src/data/site.ts`.
+- Profile text, navigation, project cards, writing entries, and social links: `src/data/site.ts`.
+- Travel map data: `src/data/travel.ts`; its photos: `public/travel/`.
 - Page sections and reusable UI: `src/components/`.
 - Contact form UI: `src/components/Contact.astro`; its email handler and Worker entry point: `functions/api/contact.ts` and `functions/worker.ts`.
 - Page composition: `src/pages/index.astro`.
 - Shared layout and document metadata: `src/layouts/Base.astro`.
 - Global layout, typography, theme variables, and shared styles: `src/styles/global.css`.
 - Search behavior, theme selection, and navigation highlighting: `src/scripts/site.js`.
-- Images: `src/assets/` and `public/projects/`.
+- Images: `src/assets/` and `public/projects/`. A project card's `image` value is the name of a `.webp` file in `public/projects/`, without the extension.
 - CV: `public/AvivCV.pdf`.
 
 ## Deploy

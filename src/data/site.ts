@@ -28,11 +28,11 @@ export const nav = [
 ];
 
 export const projects = [{
-  title: "Assayag.dev portfolio builder for personals 👤",
-  summary: "An Astro project that gives developers a template for their career and personal life, so they can advertise themselves.",
-  tags: ["[Astro]", "[TypeScript]", "[NPM]", "[Node.js]"],
-  href: "https://github.com/Assaviv",
-  image: "assayag.dev"
+  title: "ControllerDeck: your phone as a stream deck 🎛️",
+  summary: "Turns an Android phone into a programmable stream deck for a Linux desktop. It connects over USB and switches pages to match the app you're using.",
+  tags: ["[TypeScript]", "[Node.js]", "[React]", "[GNOME]", "[In Progress]"],
+  href: "https://github.com/Assaviv/ControllerDeck",
+  image: "ControllerDeck"
 },{
   title: "BypassLogic: premium code that isn't in the build 🕵️",
   summary: "A Gradle plugin that strips annotated methods from compiled bytecode, so paid features can't be unlocked on customer machines.",
